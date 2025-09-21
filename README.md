@@ -22,4 +22,4 @@ Starten appen med Expo:
 npx expo start
 
 Link til demovideo:
-https://youtube.com/shorts/2C6YasqPmSo 
+https://youtube.com/shorts/2C6YasqPmSo # Festapp
